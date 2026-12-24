@@ -49,6 +49,10 @@ Then open http://127.0.0.1:7860. This version sends the CV to the server on your
 
 A [browser test](.github/workflows/static-review.yml) reviews a fictional CV in two languages on every push.
 
+## AI tools
+
+I built this with AI coding assistants. The commits by Codex are marked as such.
+
 ## License
 
 [Apache 2.0](LICENSE)
