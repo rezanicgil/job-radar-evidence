@@ -34,10 +34,6 @@ A second experiment fine-tuned multilingual MiniLM on 1,027 English–Turkish do
 
 The [Duration Lab](https://rezanicgil-job-radar-evidence.static.hf.space/duration-lab.html) is a separate experiment: it asks whether a marked time expression describes prior experience. Its multilingual encoder is frozen; only the linear classifier is trained. The [public training features and scripts](https://huggingface.co/datasets/rezanicgil/job-radar-duration-evidence/tree/b7c3274779896b5109b28680e6a69ccaa6d35206) let another engineer regenerate both the weights and all 75 predictions from the employer-held-out experiment. Balanced accuracy was 86.7% against assistant-drafted labels. In a [separate challenge of 18 real English sentences](../reports/duration-implicit-external.json), the model got 12 right and misread both company-history examples as candidate experience. This is why its output never sets an applicant's coverage automatically.
 
-## CV project entry
-
-Built and published a bilingual CV evidence-review tool on Hugging Face. Fine-tuned a multilingual evidence classifier, evaluated it on requirements from ten employers, and shipped a local English job-sentence selector with 75.5% test F1 on SkillSpan.
-
 ## Reproduce and inspect
 
 - [Training release](../releases/match-pilot/README.md)
